@@ -18,7 +18,7 @@ HTTP-сервис на Go с Bearer JWT-аутентификацией и вст
 
 ```bash
 go mod tidy
-go run .
+go run ./cmd
 ```
 
 По умолчанию сервис слушает `:8080`.
